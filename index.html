@@ -10,12 +10,18 @@
   <meta property="og:url" content="https://www.devory.store" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Devory" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:image" content="https://www.devory.store/assets/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Devory — 기획부터 운영까지, 끝까지 책임지는 서비스 개발" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0a0e1a" />
+  <link rel="canonical" href="https://www.devory.store/" />
+  <link rel="alternate" hreflang="ko" href="https://www.devory.store/" />
+  <link rel="alternate" hreflang="en" href="https://www.devory.store/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.devory.store/" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232452d6'/><text x='32' y='45' text-anchor='middle' font-family='Arial' font-weight='700' font-size='38' fill='white'>D</text></svg>" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
@@ -39,6 +45,7 @@
     .logo b { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
     nav { display: flex; align-items: center; gap: 36px; font-size: 15px; font-weight: 500; color: var(--sub); }
     nav a:hover { color: #fff; }
+    nav .lang { border: 1px solid var(--line); border-radius: 8px; padding: 3px 11px; font-size: 13.5px; font-weight: 600; }
 
     .menu-btn { display: none; width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--line); background: transparent; color: #fff; cursor: pointer; place-items: center; }
     .menu-btn svg { width: 22px; height: 22px; stroke: currentColor; stroke-width: 2; stroke-linecap: round; fill: none; }
@@ -112,6 +119,7 @@
       header.open nav { display: flex; }
       nav a { padding: 15px 0; border-bottom: 1px solid var(--line); }
       nav a:last-child { border-bottom: 0; }
+      nav .lang { border: 0; border-radius: 0; padding: 15px 0; font-size: 16px; font-weight: 500; }
       .hero .wrap { padding-top: 80px; padding-bottom: 88px; }
       .lead { font-size: 16.5px; }
       .block { padding: 72px 0; }
@@ -132,6 +140,7 @@
         <a href="#process">진행 방식</a>
         <a href="#about">회사 소개</a>
         <a href="#contact">문의</a>
+        <a href="/en/" class="lang" lang="en" hreflang="en">EN</a>
       </nav>
       <button type="button" class="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu">
         <svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
